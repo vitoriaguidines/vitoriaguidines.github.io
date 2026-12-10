@@ -17,7 +17,7 @@ export const Resume = () => {
             >
                 <SectionHeader subtitle='Resume' title='Education and practical experience'/>
                 <motion.p variants={fadeUp} className="mt-4 text-neutral-300">
-                    I’m studying Computer Science while gaining hands-on experience in software development, ethical hacking, and DevOps operations. Through academic, personal, and professional projects — including internship experience — I’ve worked across different stages of building, testing, and operating systems in real-world environments.
+                    I’m studying Computer Science while gaining hands-on experience in software development, ethical hacking and DevSecOps, and now in AI during my exchange at the University of Tübingen. Through academic, personal, and professional projects — including internship experience — I’ve worked across different stages of building, testing, and operating systems in real-world environments.
                 </motion.p>
                 <div className="grid gap-x-10 my-16 md:grid-cols-2">
                     <motion.div variants={fadeUp} className="mb-16 md:mb-0">
