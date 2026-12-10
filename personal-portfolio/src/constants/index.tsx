@@ -30,9 +30,9 @@ import {
   Home,
   Instagram,
   Lightbulb,
+  Brain,
   Linkedin,
   Mail,
-  Server,
   Settings,
   ShieldUser,
   User,
@@ -74,7 +74,7 @@ const socialLinks: LinksType[] = [
   {
     icon: Instagram,
     label: 'Instagram',
-    link: '/https://www.instagram.com/badideame/',
+    link: 'https://www.instagram.com/badideame/',
   },
   {
     icon: Box,
@@ -105,7 +105,7 @@ const projectsData: ProjectType[] = [
   {
     imgSrc: '/images/project-ph-4.png',
     title: 'Platform Game using PyGame',
-    tags: ['Python', 'Game Desgin'],
+    tags: ['Python', 'Game Design'],
     projectLink: 'https://rbarroso.itch.io/neodroid',
   },
 ];
@@ -113,13 +113,13 @@ const projectsData: ProjectType[] = [
 const education: ExperienceType[] = [
   {
     year: '2021',
-    title: 'CS50: Introdution to Computer Science',
+    title: 'CS50: Introduction to Computer Science',
     institute: 'Harvard Online Education',
     desc: 'Focused on introducing basic programming languages and algorithm logic for beginners',
   },
   {
     year: '2022 - Present',
-    title: 'Bacharelor of Computer Science',
+    title: "Bachelor's in Computer Science",
     institute: 'Federal Fluminense University (UFF)',
     desc: 'Building my computer science foundation with a strong focus on scientific and technical learning.',
   },
@@ -129,26 +129,32 @@ const education: ExperienceType[] = [
     institute: 'Udemy / Online Course',
     desc: 'Explored DevSecOps fundamentals, including CI/CD pipelines, package structures, Docker, and secure development practices.',
   },
+  {
+    year: '2026 - 2027',
+    title: 'Academic Exchange in Computer Science',
+    institute: 'University of Tübingen (Germany)',
+    desc: 'Coursework and research in Deep Learning, Reinforcement Learning and Advanced Computer Architecture.',
+  },
 ];
 
 const experience: ExperienceType[] = [
   {
     year: '2023 – 2024',
     title: 'Web Developer Intern',
-    institute: 'Kya Engeneering',
+    institute: 'Kya Engenharia',
     desc: 'Developed a SCADA supervisory web application using Django, integrating a Python-based API with a SQL database and modern development tools.',
   },
   {
     year: '2024 – 2025',
     title: 'Red Team - Ethical Hacker Intern',
     institute: 'Globo',
-    desc: 'Worked with ethical hacking, penetration testing, security monitoring, and enterprise security tools in real-world environments.',
+    desc: 'Penetration testing of company applications with Burp Suite and Kali Linux, technical reports, CTFs and Active Directory monitoring. Built custom hardware with Raspberry Pi and ESP32 for Red Team operations.',
   },
   {
-    year: '2025 – Present',
+    year: '2025 – 2026',
     title: 'DevSecOps Intern',
     institute: 'Globo',
-    desc: 'Collaborated with development teams to integrate security into CI/CD pipelines, running SAST and DAST tools, performing threat modeling, and improving repository security.',
+    desc: 'Worked with development teams from the start of each project, integrating SAST and DAST into GitLab CI/CD pipelines, threat modeling and log monitoring on GCP.',
   },
 ];
 
@@ -207,10 +213,10 @@ const services: ServiceType[] = [
     icon: <Globe className='h-6 w-6 text-green-400' />,
   },
   {
-    title: 'Cloud and Network',
-    desc: 'Learning and exploring cloud and networking concepts, with a growing focus on cloud research, infrastructure, and distributed systems.',
-    projects: 'Final Project Research',
-    icon: <Server className='h-6 w-6 text-green-400' />,
+    title: 'AI and Security',
+    desc: 'Studying deep learning and reinforcement learning, building AI agents, and exploring how to bring security practices to LLM applications.',
+    projects: 'Exchange at Tübingen',
+    icon: <Brain className='h-6 w-6 text-green-400' />,
   },
   {
     title: 'Automation and IoT',
@@ -222,12 +228,12 @@ const services: ServiceType[] = [
 
 const statsData: StatsType[] = [
   {
-    number: '05+',
-    label: 'Researchs',
+    number: '02',
+    label: 'Research Projects',
   },
   {
-    number: '05+',
-    label: 'Years Of Experience',
+    number: '03+',
+    label: 'Years Of Internships',
   },
   {
     number: '30+',
