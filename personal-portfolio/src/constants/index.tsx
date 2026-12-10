@@ -191,6 +191,34 @@ const tools: ToolsType[] = [
     label: 'MySQL',
     imgSrc: '/images/tools/mysql.svg',
   },
+  {
+    label: 'PyTorch',
+    imgSrc: 'https://cdn.simpleicons.org/pytorch',
+  },
+  {
+    label: 'Hugging Face',
+    imgSrc: 'https://cdn.simpleicons.org/huggingface',
+  },
+  {
+    label: 'Burp Suite',
+    imgSrc: 'https://cdn.simpleicons.org/burpsuite',
+  },
+  {
+    label: 'GitLab CI',
+    imgSrc: 'https://cdn.simpleicons.org/gitlab',
+  },
+  {
+    label: 'Linux',
+    imgSrc: 'https://cdn.simpleicons.org/linux',
+  },
+  {
+    label: 'Wireshark',
+    imgSrc: 'https://cdn.simpleicons.org/wireshark',
+  },
+  {
+    label: 'Go',
+    imgSrc: 'https://cdn.simpleicons.org/go',
+  },
 ];
 
 const services: ServiceType[] = [
