@@ -13,9 +13,9 @@ export const About = () => {
             className="mt-30 scroll-mt-10"
             id='about'
             >
-                <SectionHeader subtitle='About' title='Transforming Curiosity Into Research and Inovation'/>
+                <SectionHeader subtitle='About' title='Transforming Curiosity Into Research and Innovation'/>
                 <motion.p variants={fadeUp} className="mt-4 text-neutral-300">
-                    I’m a curious Computer Science student driven by the desire to turn questions into research and understanding. I enjoy exploring how things work beneath the surface, breaking down complex systems, and learning through experimentation. My main interests lie in cybersecurity, automation, and cloud technologies, where curiosity and investigation play a key role in building reliable and secure solutions.
+                    I’m a curious Computer Science student driven by the desire to turn questions into research and understanding. I enjoy exploring how things work beneath the surface, breaking down complex systems, and learning through experimentation. My main interests lie in cybersecurity, automation, cloud technologies and, more recently, AI, where curiosity and investigation play a key role in building reliable and secure solutions.
                 </motion.p>
 
                 <motion.p variants={fadeUp} className="mt-2 text-neutral-300">
