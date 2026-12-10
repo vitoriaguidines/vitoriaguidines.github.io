@@ -8,7 +8,7 @@ export const ToolsCard = ({tool} : {tool: ToolsType}) => {
         variants={fadeUp}
         className="border border-neutral-700 rounded-md flex justify-center items-center flex-col py-4"
         >
-            <img src={tool.imgSrc} alt={tool.label}></img>
+            <img src={tool.imgSrc} alt={tool.label} className="size-12 object-contain"></img>
             <p className="font-bold mt-2">{tool.label}</p>
         </motion.div>
     );
