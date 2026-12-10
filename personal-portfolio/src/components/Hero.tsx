@@ -18,9 +18,14 @@ export const Hero = () => {
             </motion.p>
             <motion.h1
             variants={fadeUp}
-            className="text-4xl md:text-5xl lg:text-6xl font-semibold capitalize mt-2 max-w-3xl md:leading-16"
+            className="font-semibold capitalize mt-2 max-w-3xl"
             >
-                I'm <span className="text-primary">Vitória Guidine</span>, Computer Science student working on Application Security, DevSecOps and AI
+                <span className="block text-5xl md:text-6xl lg:text-7xl md:leading-20">
+                    I'm <span className="text-primary">Vitória Guidine</span>,
+                </span>
+                <span className="block text-2xl md:text-3xl lg:text-4xl mt-3 md:leading-12 text-neutral-200">
+                    Computer Science student working on Application Security, DevSecOps and AI
+                </span>
             </motion.h1>
             <motion.div
             variants={fadeUp}
