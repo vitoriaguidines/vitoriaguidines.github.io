@@ -12,11 +12,11 @@ export const Profile = () => {
                 <img src="/avatar.jpg" alt="Vitória" className="lg:w-96 rounded-2xl object-cover" />
                 <div className="mt-6">
                     <p className="text-sm text-neutral-300">Specialization:</p>
-                    <p className="text-lg capitalize">Cybersecurity, Automation and Development</p>
+                    <p className="text-lg capitalize">AppSec, DevSecOps and AI Security</p>
                 </div>
                 <div>
                     <p className="text-sm text-neutral-300">Live in:</p>
-                    <p className="text-lg capitalize">Live in Rio de Janeiro, BRAZIL</p>
+                    <p className="text-lg capitalize">Rio de Janeiro, Brazil · Tübingen, Germany (until Mar 2027)</p>
                 </div>
                 <div className="flex gap-3 pt-2 text-neutral-500">
                     {socialLinks.map((social, i) => {
