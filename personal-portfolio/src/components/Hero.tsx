@@ -20,7 +20,7 @@ export const Hero = () => {
             variants={fadeUp}
             className="text-4xl md:text-5xl lg:text-6xl font-semibold capitalize mt-2 max-w-3xl md:leading-16"
             >
-                I'm <span className="text-primary">Vitória Guidine</span>, Computer Science student at Fluminense Federal University (UFF)
+                I'm <span className="text-primary">Vitória Guidine</span>, Computer Science student working on Application Security, DevSecOps and AI
             </motion.h1>
             <motion.div
             variants={fadeUp}
